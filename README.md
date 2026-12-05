@@ -129,6 +129,11 @@ is shown on the password field and never treated as an expired session.
   deletes the account (and clears the refresh cookie) the app drops the session in every tab and
   loads `/account-deleted` as a fresh page.
 
+### Unknown short links
+
+The API redirects an unknown or malformed short code to the public `/link-not-found` page, which
+says the link doesn't exist and may have been deleted.
+
 ### Disabled links and suspended accounts
 
 The API's operator can turn a link off or suspend an account.
